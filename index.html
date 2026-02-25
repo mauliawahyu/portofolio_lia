@@ -1,0 +1,153 @@
+/* Menu Portfolio Section */
+        .menu-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 25px; }
+        .menu-card { background: white; border-radius: 15px; overflow: hidden; box-shadow: 0 5px 15px rgba(0,0,0,0.1); transition: 0.3s; }
+        .menu-card:hover { transform: translateY(-10px); }
+        .menu-img { height: 200px; background-color: #ddd; display: flex; align-items: center; justify-content: center; color: #777; font-weight: bold; background-size: cover; background-position: center; }
+        .menu-content { padding: 20px; }
+        .tag { background: var(--primary); color: white; padding: 4px 12px; border-radius: 20px; font-size: 0.8rem; display: inline-block; margin-bottom: 10px; }
+        .nutrition-info { font-size: 0.85rem; color: #666; background: #f0f4f0; padding: 10px; border-radius: 8px; margin-top: 10px; border: 1px dashed var(--primary); }
+
+        /* Skills */
+        .skills-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 20px; text-align: center; }
+        .skill-item { background: white; padding: 30px; border-radius: 50%; width: 150px; height: 150px; margin: auto; display: flex; flex-direction: column; justify-content: center; align-items: center; box-shadow: 0 5px 15px rgba(0,0,0,0.05); border: 2px solid var(--secondary); }
+        .skill-item i { font-size: 2rem; color: var(--primary); margin-bottom: 10px; }
+
+        /* Footer */
+        footer { background: #1a1a1a; color: white; text-align: center; padding: 50px 10%; }
+        .cta-btn { background: var(--accent); color: white; padding: 15px 35px; text-decoration: none; border-radius: 30px; font-weight: bold; transition: 0.3s; display: inline-block; }
+        .cta-btn:hover { background: #e68a00; transform: scale(1.05); }
+
+        @keyframes fadeIn { from { opacity: 0; transform: translateY(20px); } to { opacity: 1; transform: translateY(0); } }
+
+        @media (max-width: 768px) {
+            header h1 { font-size: 2.5rem; }
+            nav { justify-content: center; }
+            nav .links { display: none; }
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="logo">MAULIA W.N</div>
+        <div class="links">
+            <a href="#profil">Profil</a>
+            <a href="#keahlian">Keahlian</a>
+            <a href="#menu">Portofolio Menu</a>
+            <a href="#kontak">Kontak</a>
+        </div>
+    </nav>
+
+    <header>
+        <h1>Ahli Gizi & Profesional Keamanan Pangan</h1>
+        <p>S1 Kesehatan Masyarakat (Adminkes) Universitas Negeri Semarang. Menghubungkan Standar Gizi dengan Pengolahan Makanan yang Higienis.</p>
+        <a href="#menu" class="cta-btn">Lihat Portofolio Menu</a>
+    </header>
+
+    <section id="profil">
+        <h2>Tentang Saya</h2>
+        <div class="profile-container">
+            <div class="profile-text">
+                <div class="highlight-box">
+                    <p>Halo! Saya <strong>Maulia Wahyu Nurkhasanah</strong>. Sebagai lulusan Administrasi Kesehatan dari UNNES, saya memiliki visi untuk meningkatkan kualitas hidup masyarakat melalui edukasi pangan. Pengalaman saya sebagai <em>Cooker</em> di industri F&B memberikan saya perspektif praktis mengenai manajemen dapur yang tidak dimiliki banyak ahli gizi lainnya.</p>
+                    <p>Saya memegang <strong>Sertifikasi Peningkatan Keamanan Pangan</strong>, memastikan setiap sajian tidak hanya lezat, tetapi juga memenuhi standar kesehatan dan keamanan konsumsi.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="keahlian" style="background: white;">
+        <h2>Kompetensi Utama</h2>
+        <div class="skills-grid">
+            <div class="skill-item">
+                <i class="fas fa-shield-virus"></i>
+                <small>Food Safety & HACCP</small>
+            </div>
+            <div class="skill-item">
+                <i class="fas fa-file-medical"></i>
+                <small>Administrasi Kesehatan</small>
+            </div>
+            <div class="skill-item">
+                <i class="fas fa-utensils"></i>
+                <small>Manajemen Operasional Dapur</small>
+            </div>
+            <div class="skill-item">
+                <i class="fas fa-chart-line"></i>
+                <small>Analisis Gizi & Menu</small>
+            </div>
+        </div>
+    </section>
+
+    <section id="menu">
+        <h2>Portofolio Menu & Analisis Gizi</h2>
+        <p class="center" style="text-align: center; margin-bottom: 40px;">Implementasi penyusunan menu di Kedai Jiro & Warmindo Kotlam dengan pendekatan standar keamanan pangan.</p>
+        
+        <div class="menu-grid">
+            <div class="menu-card">
+                <div class="menu-img" style="background-image: url('https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&q=80')"></div>
+                <div class="menu-content">
+                    <span class="tag">Kedai Jiro</span>
+                    <h3>Nasi Ayam Geprek</h3>
+                    <p>Optimalisasi pengolahan protein ayam dengan teknik penggorengan suhu tepat untuk menjaga tekstur dan higienitas.</p>
+                    <div class="nutrition-info">
+                        <strong>Catatan Gizi:</strong> Tinggi protein, penyeimbang serat melalui lalapan segar (pencucian standar sanitasi).
+                    </div>
+                </div>
+            </div>
+
+            <div class="menu-card">
+                <div class="menu-img" style="background-image: url('https://images.unsplash.com/photo-1552611052-33e04de081de?auto=format&fit=crop&q=80')"></div>
+                <div class="menu-content">
+                    <span class="tag">Kedai Jiro</span>
+                    <h3>Mie Ayam Yamin</h3>
+                    <p>Pengaturan porsi karbohidrat dan penggunaan bumbu tanpa pengawet berlebih.</p>
+                    <div class="nutrition-info">
+                        <strong>Catatan Gizi:</strong> Penekanan pada kontrol sodium (garam) dalam kaldu.
+                    </div>
+                </div>
+            </div>
+
+            <div class="menu-card">
+                <div class="menu-img" style="background-image: url('https://images.unsplash.com/photo-1512058560566-43346af0c3da?auto=format&fit=crop&q=80')"></div>
+                <div class="menu-content">
+                    <span class="tag">Warmindo Kotlam</span>
+                    <h3>Nasi Ayam Bali & Rica</h3>
+                    <p>Pengolahan rempah tradisional sebagai antioksidan alami dalam sajian menu harian.</p>
+                    <div class="nutrition-info">
+                        <strong>Catatan Gizi:</strong> Penggunaan cabai asli untuk meningkatkan metabolisme dan vitamin C.
+                    </div>
+                </div>
+            </div>
+
+            <div class="menu-card">
+                <div class="menu-img" style="background-image: url('https://images.unsplash.com/photo-1512058560566-43346af0c3da?auto=format&fit=crop&q=80')"></div>
+                <div class="menu-content">
+                    <span class="tag">Warmindo Kotlam</span>
+                    <h3>Nasi Goreng Spesial</h3>
+                    <p>Modifikasi teknik menumis minimal minyak untuk mengurangi lemak jenuh pada sajian cepat saji.</p>
+                    <div class="nutrition-info">
+                        <strong>Catatan Gizi:</strong> Penambahan telur sebagai sumber protein lengkap.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="kontak" style="text-align: center;">
+        <h2>Hubungi Saya</h2>
+        <p>Apakah instansi Anda membutuhkan tenaga ahli yang paham administrasi kesehatan sekaligus teknis lapangan? Mari berdiskusi!</p>
+        <div style="margin-top: 30px;">
+            <p><i class="fas fa-envelope"></i> mauliawahyu@email.com</p>
+            <p><i class="fas fa-location-dot"></i> Semarang, Jawa Tengah</p>
+            <br>
+            <a href="mailto:mauliawahyu@email.com" class="cta-btn">Kirim Pesan Sekarang</a>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Maulia Wahyu Nurkhasanah, S.K.M. | Portofolio Ahli Gizi & Keamanan Pangan</p>
+        <small>Dibuat dengan dedikasi untuk Kesehatan Masyarakat Indonesia</small>
+    </footer>
+
+</body>
+</html>
